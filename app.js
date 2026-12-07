@@ -3,7 +3,7 @@ import { PACKAGES, DEFAULT_STATE, normalizeState, calculate, formatMoney, format
 const COPY = {
   ru: {
     pageTitle: 'Samarkand Grand Hall — ваш праздник в Самарканде',
-    navAbout: 'О площадке', navCalc: 'Калькулятор', contact: 'Связаться',
+    developerCredit: 'Создано RG Studio', navAbout: 'О площадке', navCalc: 'Калькулятор', contact: 'Связаться',
     eyebrow: 'Самарканд · Банкетный зал',
     heroStart: 'Банкеты, свадьбы и новогодние корпоративы', heroPlace: 'в Самарканде',
     heroText: 'Рассчитайте точную стоимость мероприятия за 30 секунд',
@@ -41,7 +41,7 @@ const COPY = {
   },
   uz: {
     pageTitle: 'Samarkand Grand Hall — Samarqanddagi bayramingiz',
-    navAbout: 'Maskan haqida', navCalc: 'Kalkulyator', contact: 'Bog‘lanish',
+    developerCredit: 'RG Studio tomonidan yaratilgan', navAbout: 'Maskan haqida', navCalc: 'Kalkulyator', contact: 'Bog‘lanish',
     eyebrow: 'Samarqand · Banket zali',
     heroStart: 'Banketlar, to‘ylar va yangi yil korporativlari', heroPlace: 'Samarqandda',
     heroText: 'Tadbiringiz narxini 30 soniyada aniq hisoblang',
