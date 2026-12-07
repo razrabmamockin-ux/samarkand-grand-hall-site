@@ -13,3 +13,6 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
 .footer-end{display:grid;gap:8px;justify-items:end}.developer-credit{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);line-height:1.5}.developer-credit img{display:block;width:28px;height:16px;opacity:.7}@media(max-width:760px){.footer-end{justify-items:center}}
+
+/* Developer credit uses the wordmark alone, without a repeated RG icon. */
+.developer-credit{gap:0}
