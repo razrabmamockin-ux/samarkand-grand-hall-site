@@ -53,6 +53,6 @@ export function telegramRequest(value, t) {
   ].join('\n');
 }
 
-export function telegramUrl(value, t, username = 'username') {
+export function telegramUrl(value, t, username = 'heisgraper') {
   return `https://t.me/${encodeURIComponent(username)}?text=${encodeURIComponent(telegramRequest(value, t))}`;
 }

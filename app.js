@@ -23,7 +23,7 @@ const COPY = {
     noExtras: 'Без дополнительных опций', noDate: 'Дата не определена', datePending: 'Дату выберем позже',
     rounded: 'округлено', roundedHint: 'Стоимость на персону округлена до цента.',
     telegram: 'Отправить расчёт в Telegram', quoteHint: 'Предварительный расчёт. Меню, дату и итоговые условия подтвердит менеджер.',
-    demoTelegram: 'Демо: получатель Telegram — @username.',
+    demoTelegram: 'Получатель Telegram — @heisgraper.',
     aboutEyebrow: 'О площадке', aboutTitle: 'Пространство для важных моментов',
     aboutText: 'Когда место становится частью вашей истории. Продуманное пространство для встреч, которые хочется запомнить.',
     capacity: 'До 600 гостей', capacityText: 'Место для близких, друзей и всей вашей команды.',
@@ -61,7 +61,7 @@ const COPY = {
     noExtras: 'Qo‘shimcha xizmatlarsiz', noDate: 'Sana belgilanmagan', datePending: 'Sanani keyinroq tanlaymiz',
     rounded: 'yaxlitlangan', roundedHint: 'Bir kishi uchun narx sentgacha yaxlitlangan.',
     telegram: 'Hisobni Telegramga yuborish', quoteHint: 'Dastlabki hisob. Menyu, sana va yakuniy shartlarni menejer tasdiqlaydi.',
-    demoTelegram: 'Demo: Telegram qabul qiluvchisi — @username.',
+    demoTelegram: 'Telegram qabul qiluvchisi — @heisgraper.',
     aboutEyebrow: 'Maskan haqida', aboutTitle: 'Muhim lahzalar uchun makon',
     aboutText: 'Maskan hikoyangizning bir qismiga aylanganda. Yodda qoladigan uchrashuvlar uchun puxta o‘ylangan makon.',
     capacity: '600 nafargacha mehmon', capacityText: 'Yaqinlaringiz, do‘stlaringiz va butun jamoangiz uchun joy.',
@@ -80,7 +80,7 @@ const COPY = {
 };
 
 const STORAGE_KEY = 'grand-hall-quote-v1';
-const CONTACTS = { telegram: 'username', phone: null };
+const CONTACTS = { telegram: 'heisgraper', phone: null };
 let saved;
 try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null'); } catch { /* Storage may be unavailable. */ }
 let state = normalizeState(saved && typeof saved === 'object' ? saved : DEFAULT_STATE);
