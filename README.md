@@ -1,1 +1,0 @@
-# Samarkand Grand Hall

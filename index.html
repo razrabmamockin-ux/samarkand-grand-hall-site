@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta name="description" content="Samarkand Grand Hall — демо сайта банкетного зала в Самарканде. Рассчитайте стоимость мероприятия, выберите меню и отправьте расчёт в Telegram.">
+  <title>Samarkand Grand Hall — ваш праздник в Самарканде</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="icon-arch" viewBox="0 0 32 36"><path d="M3 34V16C3 9 9 4 16 2c7 2 13 7 13 14v18M8 34V17c0-5 3-9 8-11 5 2 8 6 8 11v17M1 34h30"/></symbol>
+      <symbol id="icon-guests" viewBox="0 0 32 32"><circle cx="16" cy="10" r="4"/><path d="M9 28v-4a7 7 0 0 1 14 0v4M7 8a4 4 0 0 0 0 8M25 8a4 4 0 0 1 0 8M3 26v-4a6 6 0 0 1 5-6M29 26v-4a6 6 0 0 0-5-6"/></symbol>
+      <symbol id="icon-parking" viewBox="0 0 32 32"><rect x="4" y="4" width="24" height="24" rx="3"/><path d="M13 24V9h5a5 5 0 0 1 0 10h-5"/></symbol>
+      <symbol id="icon-spark" viewBox="0 0 32 32"><path d="m16 3 3.6 9.4L29 16l-9.4 3.6L16 29l-3.6-9.4L3 16l9.4-3.6L16 3Z"/></symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 11h18M7 15h3M14 15h3"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#" aria-label="Samarkand Grand Hall">
+        <svg class="brand-mark" aria-hidden="true"><use href="#icon-arch"/></svg>
+        <span>Samarkand<span class="brand-sub">Grand Hall</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navigation">
+        <a href="#about" data-i18n="navAbout">О площадке</a>
+        <a href="#calculator" data-i18n="navCalc">Калькулятор</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="RU / UZ">
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+        </div>
+        <a href="#contacts" class="button button-outline header-contact" data-i18n="contact">Связаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">Самарканд · Банкетный зал</p>
+        <h1><span data-i18n="heroStart">Банкеты, свадьбы и новогодние корпоративы</span> <em data-i18n="heroPlace">в Самарканде</em></h1>
+        <p class="hero-description" data-i18n="heroText">Рассчитайте точную стоимость мероприятия за 30 секунд</p>
+        <a class="button button-gold" href="#calculator" data-i18n="calcCta">Рассчитать стоимость</a>
+        <p class="hero-foot" data-i18n="heroFoot">От камерного вечера до большого торжества</p>
+      </div>
+      <figure class="hero-art">
+        <div class="arch-panel" aria-hidden="true">
+          <svg class="architectural-art" viewBox="0 0 380 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M35 420V185C35 99 104 30 190 30s155 69 155 155v235" stroke="currentColor"/>
+            <path d="M55 420V189C55 114 115 54 190 54s135 60 135 135v231" stroke="currentColor" opacity=".3"/>
+            <path d="M83 420V210C83 151 127 97 190 73c63 24 107 78 107 137v210" stroke="currentColor"/>
+            <path d="M104 420V212c0-49 35-94 86-115 51 21 86 66 86 115v208" stroke="currentColor" opacity=".3"/>
+            <path d="M190 73v347" stroke="currentColor" stroke-dasharray="3 7" opacity=".35"/>
+            <circle cx="190" cy="217" r="37" stroke="currentColor"/><circle cx="190" cy="217" r="4" fill="currentColor"/>
+            <path d="M20 420h340M55 437h270M138 376h104M154 367h72" stroke="currentColor"/>
+          </svg>
+          <span class="arch-monogram">SGH</span>
+        </div>
+        <figcaption><span data-i18n="photoLabel">Здесь будет фото вашего зала</span><small data-i18n="photoMeta">Samarkand Grand Hall · Демо-визуализация</small></figcaption>
+      </figure>
+    </section>
+
+    <section class="calculator-section section" id="calculator">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="calcEyebrow">Планируем с удовольствием</p>
+          <h2 data-i18n="calcTitle">Ваш праздник начинается здесь</h2>
+          <p data-i18n="calcText">Выберите детали — мы посчитаем всё остальное.</p>
+        </div>
+        <div class="calculator-layout">
+          <form id="calculator-form" class="calculator-form">
+            <fieldset>
+              <legend data-i18n="eventLabel">Тип мероприятия</legend>
+              <div class="event-options">
+                <label class="event-option"><input type="radio" name="event" value="corporate" checked><span data-i18n="events.corporate">Корпоратив</span></label>
+                <label class="event-option"><input type="radio" name="event" value="wedding"><span data-i18n="events.wedding">Свадьба / Той</span></label>
+                <label class="event-option"><input type="radio" name="event" value="birthday"><span data-i18n="events.birthday">День рождения / Юбилей</span></label>
+              </div>
+            </fieldset>
+
+            <div class="guest-control">
+              <div class="guest-heading"><label for="guests" data-i18n="guestsLabel">Количество гостей</label><div class="guest-value"><output id="guest-count" for="guests">100</output><span data-i18n="guestUnit">гостей</span></div></div>
+              <input type="range" id="guests" name="guests" min="20" max="600" step="5" value="100">
+              <div class="range-limits" aria-hidden="true"><span>20</span><span>600</span></div>
+            </div>
+
+            <fieldset>
+              <legend data-i18n="menuLabel">Пакет меню</legend>
+              <div class="menu-options">
+                <label class="menu-card">
+                  <input type="radio" name="package" value="base">
+                  <span class="menu-content"><span class="menu-heading"><strong data-i18n="packages.base">Базовый</strong><span class="menu-price">100 <small data-i18n="perGuest">USD / чел</small></span></span><span class="menu-description" data-i18n="descriptions.base">Холодные закуски, 2 салата, 2 горячих блюда, чай и хлеб.</span></span>
+                </label>
+                <label class="menu-card">
+                  <input type="radio" name="package" value="optimal" checked>
+                  <span class="menu-content"><span class="menu-heading"><strong data-i18n="packages.optimal">Оптимальный</strong><span class="menu-price">200 <small data-i18n="perGuest">USD / чел</small></span></span><span class="menu-description" data-i18n="descriptions.optimal">Расширенное меню, плов / шашлык, фрукты и напитки.</span><span class="recommended" data-i18n="recommended">Рекомендуем</span></span>
+                </label>
+                <label class="menu-card">
+                  <input type="radio" name="package" value="premium">
+                  <span class="menu-content"><span class="menu-heading"><strong data-i18n="packages.premium">Премиум</strong><span class="menu-price">500 <small data-i18n="perGuest">USD / чел</small></span></span><span class="menu-description" data-i18n="descriptions.premium">Авторская подача, морепродукты / мясное ассорти, десертный стол.</span></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="extras-fieldset">
+              <legend><span data-i18n="extrasLabel">Особенные детали</span><small data-i18n="optional">По желанию</small></legend>
+              <label class="extra-option"><input type="checkbox" name="extra" value="decor"><span data-i18n="extras.decor">Оформление зала</span><span class="extra-price">+2 000 <small>USD</small></span></label>
+              <label class="extra-option"><input type="checkbox" name="extra" value="sound"><span data-i18n="extras.sound">Звук и свет</span><span class="extra-price">+1 500 <small>USD</small></span></label>
+              <label class="extra-option"><input type="checkbox" name="extra" value="host"><span data-i18n="extras.host">Ведущий вечера</span><span class="extra-price">+1 000 <small>USD</small></span></label>
+            </fieldset>
+
+            <div class="date-control">
+              <label for="date" data-i18n="dateLabel">Желаемая дата</label>
+              <input type="date" id="date" name="date" aria-describedby="date-hint">
+              <p class="field-hint" id="date-hint" data-i18n="dateHint">Можно выбрать позже. Доступность подтвердит менеджер.</p>
+            </div>
+          </form>
+
+          <aside class="quote-card" aria-labelledby="quote-title">
+            <div class="quote-top"><p class="eyebrow" data-i18n="summaryEyebrow">Ваше торжество</p><svg aria-hidden="true"><use href="#icon-arch"/></svg></div>
+            <h3 id="quote-title" data-i18n="summaryTitle">Всё складывается</h3>
+            <p id="quote-selection">Корпоратив · 100 гостей</p>
+            <p id="quote-package" class="quote-detail">Оптимальный · 200 USD / чел</p>
+            <div class="quote-breakdown">
+              <div><span data-i18n="menuSubtotal">Меню</span><span id="quote-menu">20 000 USD</span></div>
+              <div><span data-i18n="extraSubtotal">Дополнительные опции</span><span id="quote-extras">0 USD</span></div>
+            </div>
+            <div class="quote-total" role="status" aria-live="polite" aria-atomic="true">
+              <span class="total-label" data-i18n="totalLabel">Итоговая стоимость</span>
+              <p class="total-value"><strong id="quote-total">20 000</strong><span>USD</span></p>
+              <div class="per-person"><span data-i18n="personLabel">На 1 персону</span><strong><span id="quote-person">200</span> USD</strong></div>
+            </div>
+            <p id="rounding-hint" class="field-hint" data-i18n="roundedHint" hidden>Стоимость на персону округлена до цента.</p>
+            <p class="quote-date"><svg aria-hidden="true"><use href="#icon-calendar"/></svg><span id="quote-date" data-i18n="datePending">Дату выберем позже</span></p>
+            <a id="telegram-quote" class="button button-gold telegram-button" href="https://t.me/username" target="_blank" rel="noopener noreferrer" data-i18n="telegram">Отправить расчёт в Telegram</a>
+            <p class="field-hint quote-hint" data-i18n="quoteHint">Предварительный расчёт. Меню, дату и итоговые условия подтвердит менеджер.</p>
+            <p class="demo-note" data-i18n="demoTelegram">Демо: получатель Telegram — @username.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section container" id="about">
+      <div class="section-heading about-heading">
+        <div><p class="eyebrow" data-i18n="aboutEyebrow">О площадке</p><h2 data-i18n="aboutTitle">Пространство для важных моментов</h2></div>
+        <p data-i18n="aboutText">Когда место становится частью вашей истории. Продуманное пространство для встреч, которые хочется запомнить.</p>
+      </div>
+      <div class="benefits">
+        <article class="benefit-card"><svg aria-hidden="true"><use href="#icon-guests"/></svg><h3 data-i18n="capacity">До 600 гостей</h3><p data-i18n="capacityText">Место для близких, друзей и всей вашей команды.</p></article>
+        <article class="benefit-card"><svg aria-hidden="true"><use href="#icon-parking"/></svg><h3 data-i18n="parking">Собственная парковка</h3><p data-i18n="parkingText">Удобное начало вечера для каждого гостя.</p></article>
+        <article class="benefit-card"><svg aria-hidden="true"><use href="#icon-spark"/></svg><h3 data-i18n="organization">Организация под ключ</h3><p data-i18n="organizationText">Поможем собрать все детали в один красивый праздник.</p></article>
+      </div>
+      <div class="gallery">
+        <figure class="gallery-item gallery-hall"><div class="gallery-placeholder" aria-hidden="true"><div class="hall-arches"><i></i><i></i><i></i></div><span data-i18n="placeholder">Место для фотографии</span></div><figcaption data-i18n="galleryMain">Пространство вашего торжества</figcaption></figure>
+        <figure class="gallery-item gallery-detail"><div class="gallery-placeholder" aria-hidden="true"><div class="table-illustration"><i></i><b></b><em></em></div><span data-i18n="placeholder">Место для фотографии</span></div><figcaption data-i18n="galleryDetail">Внимание к каждой детали</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contacts">
+      <div class="contact-layout container">
+        <div><p class="eyebrow" data-i18n="contactEyebrow">Будем рады знакомству</p><h2 data-i18n="contactTitle">Обсудим ваш праздник?</h2><p class="contact-description" data-i18n="contactText">Поделитесь идеей. Вместе найдём её лучшее воплощение.</p><div class="contact-buttons"><button type="button" id="call-button" class="button button-dark" data-i18n="call">Позвонить</button><a class="button button-outline" id="contact-telegram" href="https://t.me/username" target="_blank" rel="noopener noreferrer" data-i18n="write">Написать в Telegram</a></div></div>
+        <div class="contact-details"><div><svg aria-hidden="true"><use href="#icon-pin"/></svg><div><p class="contact-label" data-i18n="addressLabel">Где мы</p><p class="contact-value" data-i18n="address">г. Самарканд</p><p class="field-hint" data-i18n="addressNote">Точный адрес будет добавлен</p></div></div><div><svg aria-hidden="true"><use href="#icon-calendar"/></svg><div><p class="contact-label" data-i18n="hoursLabel">Демо-график работы</p><p class="contact-value" data-i18n="hours">Ежедневно, 10:00–23:00</p></div></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer container"><a class="footer-brand" href="#">Samarkand Grand Hall</a><p data-i18n="footerLine">События проходят. Впечатления остаются.</p><span data-i18n="footer">Демонстрационный проект</span></footer>
+
+  <dialog id="contact-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><svg class="dialog-icon" aria-hidden="true"><use href="#icon-arch"/></svg><h2 id="dialog-title" data-i18n="demoTitle">Контакты скоро появятся</h2><p id="dialog-description" data-i18n="demoText">Это демонстрационный сайт. Номер телефона и точный адрес зала ещё не добавлены.</p><button class="button button-dark" type="button" id="dialog-close" data-i18n="close">Понятно</button></dialog>
+</body>
+</html>
